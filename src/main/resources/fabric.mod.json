@@ -8,7 +8,7 @@
 		"Dotquard"
 	],
 	"contact": {
-		"sources": "https://github.com/"
+		"sources": "https://github.com/Dotquard/Craftulator"
 	},
 	"license": "MIT",
 	"icon": "assets/craftulator/icon.png",
@@ -29,8 +29,8 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

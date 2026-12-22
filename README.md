@@ -29,9 +29,15 @@ Craftulator calculates the result directly inside the Recipe Book.
 
 ## Compatibility
 
-- Minecraft 26.3
+- Minecraft 26.4
 - Fabric
 - Client-side mod
+
+Download `craftulator-1.1.0+26.4.jar` from the [Releases page](https://github.com/Dotquard/Craftulator/releases) and place it in your Fabric profile's `mods` folder. Fabric API is required.
+
+## Build from source
+
+Use Java 25 and run `./gradlew build` (or `gradlew.bat build` on Windows). The mod jar is written to `build/libs/craftulator-1.1.0+26.4.jar`; the `-sources.jar` file is for developers and should not be installed as a mod.
 
 ## License
 
